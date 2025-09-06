@@ -1,0 +1,27 @@
+# Virtual environments
+football_env/
+football_analytics_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# MacOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Large model files (optional - you may want to use Git LFS for these)
+# *.pt
+# *.mp4
+
+# Environment variables
+.env
